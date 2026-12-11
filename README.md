@@ -13,7 +13,7 @@ O objetivo é apresentar de forma clara, amigável e profissional quem é o Migu
 - **Experiência:** atuação na Johnson & Johnson MedTech, na área de Cotação (Commercial Operation / Commercial Excellence).
 - **Escolaridade:** EMEF República do Panamá.
 - **Cursos:** Fundação Bradesco e Sebrae.
-- **Contato:** formas de falar com o Miguel.
+- **Contato:** 2008miguelsantana@gmail.com
 
 ## Recursos
 
@@ -26,10 +26,10 @@ O objetivo é apresentar de forma clara, amigável e profissional quem é o Migu
 
 ## Tecnologias
 
-- **HTML5:** estrutura e conteúdo.
-- **CSS3:** variáveis de cor, Grid, Flexbox, transições e animações.
+- **HTML:** estrutura e conteúdo.
+- **CSS:** variáveis de cor, Grid, Flexbox, transições e animações.
 - **JavaScript:** alternância de tema, aparecimento dos elementos ao rolar e destaque do menu.
-- **Fonte:** [Nunito](https://fonts.google.com/specimen/Nunito), carregada do Google Fonts.
+- **Fonte:** [Nunito]
 
 ## Estrutura
 
@@ -41,17 +41,7 @@ O objetivo é apresentar de forma clara, amigável e profissional quem é o Migu
 
 ## Como usar
 
-Basta abrir o `index.html` em qualquer navegador. Para publicar na internet, é possível usar o GitHub Pages: em **Settings > Pages**, escolha a branch `main` e a pasta `/ (root)`.
-
-## Como editar
-
-- **Textos:** estão dentro da tag `<main>` do `index.html`.
-- **Cores:** ficam no início do arquivo, na regra `:root`, em variáveis como `--accent`, `--sun` e `--bg`.
-- **Novos cursos:** copie um item `<li><b>...</b><span>...</span></li>` da lista de cursos e troque o texto.
-
-## Privacidade
-
-O arquivo inclui a marcação `noindex`, que pede aos buscadores que não listem a página. Ela não impede o acesso de quem tiver o link.
+Basta abrir o `index.html` em qualquer navegador.
 
 ## Autor
 
