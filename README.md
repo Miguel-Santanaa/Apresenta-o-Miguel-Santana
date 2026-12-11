@@ -8,7 +8,7 @@ O objetivo é apresentar de forma clara, amigável e profissional quem é o Migu
 
 ## Seções do site
 
-- **Início:** apresentação, cargo e resumo da atuação atual, com os sistemas e portais que já utilizou (Salesforce, Inpart, Opmenexo e Gtplan) e a formação complementar.
+- **Início:** apresentação, cargo e resumo da atuação atual, com os sistemas e portais que já utilizei (Salesforce, Inpart, Opmenexo e Gtplan) e a formação complementar.
 - **Sobre mim:** quem é, objetivo profissional e planos para o futuro.
 - **Experiência:** atuação na Johnson & Johnson MedTech, na área de Cotação (Commercial Operation / Commercial Excellence).
 - **Escolaridade:** EMEF República do Panamá.
